@@ -88,7 +88,7 @@ class Aluno extends Pessoa with Ano {
   }
 
   // Calcula a média das duas notas.
-  double get media => (nota1 + nota2) / 2;
+    double get media => (nota1 + nota2) / 2;
 
   // Converte o objeto Aluno em Map.
   Map<String, dynamic> toMap() {
